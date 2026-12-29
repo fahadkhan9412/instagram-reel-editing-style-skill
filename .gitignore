@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# personal footage, voice, transcripts and renders stay out of this public repo
+work/
+*.mp4
+*.mov
+*.wav
+words.json
+person/
+# build output, packages, caches
+frames/
+stills/
+node_modules/
+__pycache__/
+*.pyc
+*.onnx
+*.zip

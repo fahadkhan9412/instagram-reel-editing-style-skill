@@ -1,0 +1,16 @@
+# EDL (W/edl.json)
+Canvas is 1080x1920; x, y in pixels; times in seconds of tight.mp4. Only `duration` is required. `out` = when the exit starts (takes 0.27 s). File names are relative to W.
+- `duration`: end of the video. May run past the footage for the end card.
+- `negativeFlash`: default true.
+- `theme`: `{bg,edge,dark,bright,accent,panel,ink,onAccent,check}`, all `#rrggbb`. dark/bright = text gradient, accent = pills/dots/borders, panel = end card background, optional `ribbon` = ribbon colour.
+- `shots[]`: `{from,to,cam:[{t,x,top,height},...],enter:"none"?,exit:"left|right"?,hide:true?}`. No subject is drawn outside a shot. `x` = subject centre 0-1, `top` = y of the head, `height` = subject height in px. Later `cam` entries animate over 0.45 s. If the footage crops the person at the bottom, they are pinned to the frame's bottom edge and only `x` and `height` matter. Make a new shot at every source cut (`cuts.json`) or change of person: framing is measured per shot. `enter:"none"` for continuous footage.
+  Presets: centred full body `x .5 top 655 height 1050`; under cards `top 875 height 705`; side `x .66 top 835 height 860`; waist-up `height 1100-1250`.
+- `text[]`: `{text,at}` or `{words:[["we've",2.54],["got",2.92]]}`, plus `style:"hero|lead"` (default hero), `x`, `y` (baseline), `align:"center|left|right"`, `size` (hero 400, lead 88), `fit` (max width; text shrinks to it, 960), `out`, `layer:"behind|front"`, `color`, `pixels:false`, `plate:true` (accent bar behind a lead line; use with `color:"#ffffff"`, `layer:"front"`).
+  Spacing: lead baseline = hero baseline - hero size x 0.85 or more. Stacked heroes: size x 0.87 apart. Urdu/Arabic is detected and animates by whole word (joined letters stay intact); keep its size at 330 or less and allow more height.
+- `images[]`: `{src,at,out,x,y,w,h,rot,border:"red|white",layer}`, x/y = centre. Video card: `clip:"NAME", frames:N` instead of `src`. `shape:"circle"`, `zoom`, `fy` (0 top - 1 bottom crop focus) are optional. Three-card fan: x 200/540/850, y about 550, middle one largest and listed last.
+- `phones[]`: `{at,out,x,y,w,src?,scroll?}`; `src` = tall screenshot that scrolls. Without it: a search mockup using `query`, `result`, `sub`. Default w 540, height = 2.185 x w.
+- `pills[]`: `{text,at,out,x,y,size}`. `badges[]`: `{icon:"check|search|up|play|heart|pin|phone|cross|plane" or src,at,out,x,y,size}`.
+- `rings[]`: `{at,x,y,kind:"dots|lines"}`; start it 0.05-0.15 s before the new shot. `ribbons[]`: `{at,x,w,y0,y1}`; 0.35-0.5 s before a transition.
+- `trans[]`: `{at,kind:"whip|zoom|spin|wipe",dir:"left|right|up|down"}` = full-frame transition with motion blur and its own whoosh; `at` = the exact source cut. `wipe` = plane + colour stripes, keep it for 2-3 big topic changes. Alternate the kinds. Use `enter:"none"` on the shots either side. Items whose `out` is within 0.35 s before the cut are held until it. Leave `rings` only next to zoom/spin.
+- `card`: `{at,title,items[],price,prefix,suffix,comma,per,cta,logo or initial,contact:{icon,line1,line2},itemsAt,step}`; numeric `price` counts up. The wipe starts 0.27 s before `at`. Allow 5 s or more. 4-7 items.
+- `sfx[]`: extra sounds `{at,name}`: whoosh whooshS flutter ding pop tick boom thud riser sweep click glitch.

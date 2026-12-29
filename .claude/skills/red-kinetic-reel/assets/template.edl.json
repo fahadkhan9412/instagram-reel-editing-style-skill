@@ -1,0 +1,274 @@
+{
+ "duration": 14.8,
+ "negativeFlash": true,
+ "shots": [
+  {
+   "from": 0,
+   "to": 2.3,
+   "cam": [
+    {
+     "t": 0
+    }
+   ]
+  },
+  {
+   "from": 2.45,
+   "to": 4.2,
+   "cam": [
+    {
+     "t": 2.45,
+     "top": 875,
+     "height": 705
+    }
+   ]
+  },
+  {
+   "from": 4.27,
+   "to": 5.6,
+   "cam": [
+    {
+     "t": 4.27
+    }
+   ],
+   "enter": "lines"
+  },
+  {
+   "from": 5.6,
+   "to": 8.2,
+   "enter": "none",
+   "cam": [
+    {
+     "t": 5.6
+    },
+    {
+     "t": 5.62,
+     "x": 0.66,
+     "top": 835,
+     "height": 860
+    }
+   ]
+  },
+  {
+   "from": 8.27,
+   "to": 9.3
+  }
+ ],
+ "rings": [
+  {
+   "at": 2.3,
+   "y": 800
+  },
+  {
+   "at": 4.2,
+   "kind": "lines"
+  },
+  {
+   "at": 8.2,
+   "kind": "lines"
+  }
+ ],
+ "ribbons": [
+  {
+   "at": 1.95
+  },
+  {
+   "at": 8.85
+  }
+ ],
+ "text": [
+  {
+   "style": "lead",
+   "words": [
+    [
+     "and",
+     0.16
+    ],
+    [
+     "building",
+     0.46
+    ],
+    [
+     "your",
+     0.7
+    ],
+    [
+     "marketing",
+     1.12
+    ]
+   ],
+   "y": 470,
+   "out": 2.1
+  },
+  {
+   "text": "Strategy",
+   "at": 1.56,
+   "y": 660,
+   "out": 2.15
+  },
+  {
+   "style": "lead",
+   "words": [
+    [
+     "we've",
+     2.54
+    ],
+    [
+     "got",
+     2.92
+    ],
+    [
+     "it",
+     3.08
+    ],
+    [
+     "all",
+     3.32
+    ]
+   ],
+   "y": 860,
+   "out": 4.0
+  },
+  {
+   "text": "Covered",
+   "at": 3.6,
+   "y": 1050,
+   "size": 250,
+   "out": 4.05
+  },
+  {
+   "style": "lead",
+   "text": "Let",
+   "at": 4.46,
+   "y": 440,
+   "x": 200,
+   "out": 5.4
+  },
+  {
+   "text": "BRAND",
+   "at": 4.7,
+   "y": 690,
+   "size": 300,
+   "out": 5.45
+  },
+  {
+   "style": "lead",
+   "text": "your",
+   "at": 5.7,
+   "x": 100,
+   "align": "left",
+   "y": 230,
+   "out": 8.0
+  },
+  {
+   "text": "Content",
+   "at": 5.88,
+   "x": 90,
+   "align": "left",
+   "y": 400,
+   "size": 210,
+   "out": 8.05
+  },
+  {
+   "text": "Branding",
+   "at": 6.82,
+   "x": 90,
+   "align": "left",
+   "y": 580,
+   "size": 210,
+   "out": 8.05
+  },
+  {
+   "text": "Call us",
+   "at": 8.4,
+   "y": 760,
+   "out": 9.6
+  }
+ ],
+ "images": [
+  {
+   "at": 2.5,
+   "out": 4.0,
+   "x": 200,
+   "y": 620,
+   "w": 290,
+   "h": 370,
+   "rot": -6,
+   "src": ""
+  },
+  {
+   "at": 2.62,
+   "out": 4.0,
+   "x": 850,
+   "y": 600,
+   "w": 290,
+   "h": 330,
+   "rot": 7,
+   "src": ""
+  },
+  {
+   "at": 2.56,
+   "out": 4.0,
+   "x": 540,
+   "y": 500,
+   "w": 380,
+   "h": 450,
+   "rot": 3,
+   "src": ""
+  }
+ ],
+ "phones": [
+  {
+   "at": 6.2,
+   "out": 8.05,
+   "x": 220,
+   "y": 1300,
+   "w": 360,
+   "h": 780,
+   "layer": "behind"
+  }
+ ],
+ "pills": [
+  {
+   "at": 2.75,
+   "out": 4.0,
+   "text": "the",
+   "x": 200,
+   "y": 400
+  }
+ ],
+ "badges": [
+  {
+   "at": 3.3,
+   "out": 4.05,
+   "x": 900,
+   "y": 760,
+   "icon": "check"
+  },
+  {
+   "at": 4.95,
+   "out": 5.45,
+   "x": 860,
+   "y": 340,
+   "icon": "up"
+  }
+ ],
+ "card": {
+  "at": 9.55,
+  "title": "Offer title",
+  "items": [
+   "Service one",
+   "Service two",
+   "Service three",
+   "Service four"
+  ],
+  "price": 0,
+  "suffix": " PKR",
+  "per": "month",
+  "cta": "START",
+  "initial": "B",
+  "contact": {
+   "line1": "Contact line",
+   "line2": "000 000 0000"
+  }
+ }
+}
